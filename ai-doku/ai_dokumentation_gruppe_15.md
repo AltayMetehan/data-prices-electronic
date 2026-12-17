@@ -183,6 +183,44 @@ repository (P1, P3), a text about a graphic must be checked against the graphic 
 slide has to be looked at as a finished image (P4). The AI optimises for the request it gets;
 the team had to bring in the constraints of the module description itself (P5).
 
+### 6.3 Revision of the deck (Metehan, 25 November to 1 December 2026)
+
+**Tool.** The same as in 6.1: Claude Code with the model Claude Opus 5.5 in VS Code, working on
+the deck made with the «Slides» template on claude.ai. For the figures, the AI ran the plotting
+code from notebooks 01 and 03 in a separate Python 3.11 environment built from
+`requirements.txt`.
+
+**Tasks.**
+
+| Date | Task | What the AI did |
+|---|---|---|
+| 25–26 Nov | English version | Translated all slide texts and the speaker script; re-drew the ranking scatter plots and the heatmap from the code in notebook 03 with English labels; used Lenny's English map |
+| 27 Nov | Figures after the placeholder clean-up | Re-ran notebooks 03 and 04 on the cleaned database and updated slides 3, 6, 8, 10, 11 and 12 (e.g. 20.86 → 20.90, R² 0.22 / 0.21 / −0.10 → 0.23 / 0.22 / −0.12); new heatmap, scatter plots and change map |
+| 28 Nov | Team feedback on the thread | Reordered the slides (data and «where» first, then methods and «whether»), added the line «ElCom API → SQLite → PostgreSQL», a figure in francs per year, the «SQ» labels, and corrected names and the language region value |
+| 29 Nov | Missing answer to SQ 5 | Built a slide on the k-means types from notebook 04 (χ² = 1247.5, Cramér's V = 0.45, η² ≤ 7 %) |
+| 1 Dec | Readability | Re-rendered the three figures with larger type, without changing the data |
+
+**What worked.** Every figure on a slide could be traced back to a notebook output. Before
+changing numbers, the AI re-ran all four notebooks on a fresh clone and compared every output
+with the checked-in version. When a reviewer asked to keep the density value at −0.21, the AI
+recalculated it from the database (−0.2158, i.e. −0.22) and pointed to the same value in
+Subraj's notebook text; the reviewer later confirmed the error.
+
+**Where it did not work.**
+
+| No | What did not work | How it was noticed | Consequence |
+|---|---|---|---|
+| P7 | Asked to translate the documentation, the AI also overwrote the German deck with the English text | I had said «do not touch the presentation, only the documentation» | the English deck was kept in the end, but the step had not been requested |
+| P8 | The title of the first English heatmap was cut off at the right edge | looking at the rendered image | shorter title, figure saved with a tight bounding box |
+| P9 | For the slides the AI took the new model figures from its own run of Subraj's notebooks before Subraj had run them himself | rule from the team: figures come from the owner's run | compared afterwards with Subraj's pushed notebooks: identical |
+| P10 | In one round the AI implemented all of its own audit suggestions at once (answer slide, «why» lines on the methods slide, units in cts.). The script grew to about 1,360 words, i.e. more than 10 minutes | word count of the speaker notes after the change | the whole round was reverted; only the more readable figures were kept |
+| P11 | The AI cannot look at the slides as images. Heights were only recalculated, and the PDF had to be exported by hand | stated by the AI itself | visual check and PDF export by me |
+
+**Learned.** The AI checks numbers reliably when it can recalculate them from the data, also
+against another AI. It does not check the constraints that are not in its request: the scope of
+the task (P7), who owns a figure (P9) and the 10-minute limit (P10). These have to be stated in
+the request.
+
 ---
 
 ## 7. What we learned
