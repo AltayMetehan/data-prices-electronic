@@ -654,21 +654,18 @@ Rechner.
 
 ### Tatsächlich offen
 
-- Gruppennummer von Moodle, für die Dateinamen bei der Abgabe
 - Mail an die Dozenten für eine Ersteinschätzung, falls Fragen auftauchen.
   Laut Aufgabenstellung genügen zwei bis drei Sätze mit Thema und Forschungsfrage
 - Wer lädt die drei Dateien hoch. Das Original verlangt, dass eine Person pro Gruppe
   Video, zip und PDF hochlädt. Das Erstellen bleibt auf drei Personen verteilt, aber
   die hochladende Person müssen wir bestimmen
-- Datumsfehler auf Moodle bei der Abgabe des Endprojekts: Der Titel nennt den
-  10.01.2027, das Fälligkeitsfeld darunter den 11.01.2026. Bei den Dozenten
-  nachfragen
-- Auf welcher Ebene erwartet der Dozent die Analyse, Gemeinde oder Netzbetreiber.
-  In der Mail an die Dozenten fragen
-- Termin und Raum der Konzept-Präsentation aus der Moodle-Registrierung bestätigen.
-  Die Angabe «8. Dezember, 11:00, SW301» in Abschnitt 8 stammt aus unserer
-  Registrierung, nicht aus der Aufgabenstellung; auf Moodle steht nur «Wochen 10
-  bis 14»
+- Analyseebene Gemeinde oder Netzbetreiber: durch die eigene Analyse beantwortet,
+  keine Rückfrage nötig. Die Arbeit bearbeitet beide Ebenen; das Modell auf Ebene der
+  485 Netzbetreiber gehört zu Pflicht 5, und der Befund, dass der Netzbetreiber 94 bis
+  97 Prozent der Preisstreuung erklärt, ist ein Ergebnis und keine offene Frage
+  (`scripts/03_analyse_subraj.ipynb`, η² zwischen den Netzbetreibern: 94.9 / 94.0 /
+  96.8 Prozent für 2021, 2024 und 2027). Am 8. Dezember 2026 auf Gemeindeebene
+  präsentiert, ohne Beanstandung
 
 ---
 

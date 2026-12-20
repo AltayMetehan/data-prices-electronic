@@ -6,7 +6,7 @@
 # Punkteliste
 
 Data Analytics, ZHAW, HS2026 · Lenny Frei · Metehan Altay · Sub Raj Singh
-Stand: 27. November 2026
+Stand: 20. Dezember 2026
 
 **Was geprüft ist und was nicht.** Die mit 🔍 markierten Angaben wurden unabhängig
 nachgerechnet oder nachgezählt: auf einem frischen Klon, in einer frischen virtuellen
@@ -155,7 +155,7 @@ Kreuzvalidierung ist ausdrücklich gedeutet (04 §6).
 
 **Stand: ✅ erfüllt.**
 
-### Pflicht 8 🟡 Dokumentation der AI-Nutzung · alle, gebündelt von Subraj
+### Pflicht 8 ✅ Dokumentation der AI-Nutzung · alle, gebündelt von Subraj
 
 > «Documentation of AI usage for creating the code and the presentation (the use of AI
 > is not only allowed but desired), including the advantages and disadvantages you
@@ -163,27 +163,30 @@ Kreuzvalidierung ist ausdrücklich gedeutet (04 §6).
 
 | Teil | Beleg |
 |---|---|
-| Lenny | `ai-doku/ai_dokumentation_lenny.md` – 15 dokumentierte Fehlschläge mit Datum, dazu Abschnitte «Was gut funktioniert hat» und «Was mühsam war» |
+| Lenny | `ai-doku/ai_dokumentation_lenny.md` – 🔍 21 dokumentierte Fehlschläge, die ersten 15 mit Datum in der Überschrift, dazu Abschnitte «What worked well» und «What was tedious» |
 | Metehan | `ai-doku/AI-Documentation_DataCollection_Metehan.md`, `ai-doku/AI-Documentation_SQLite_Metehan.md`, `ai-doku/AI-Documentation_PostgreSQL_Metehan.md`, `ai-doku/AI-Documentation_Presentation_Metehan.md` |
 | Subraj | `ai-doku/ai_dokumentation_subraj.md` – Sitzungsprotokoll mit dokumentierten Fehlschlägen, Vorteile, Nachteile |
 
-| Gebündelt | `ai-doku/ai_dokumentation_gruppe_15.md` – Werkzeuge, Einsatz pro Aufgabe, Vorteile, Nachteile, 18 Fälle, in denen etwas nicht funktioniert hat, Lehren, Vorschlag für Folien und Video |
+| Gebündelt | `ai-doku/ai_dokumentation_gruppe_15.md` – Werkzeuge, Einsatz pro Aufgabe, Vorteile, Nachteile, 🔍 36 Fälle, in denen etwas nicht funktioniert hat (19 in Abschnitt 5, 17 in Abschnitt 6), Lehren, Vorschlag für Folien und Video |
 
 🔍 Geprüft: Alle fünf Dateien enthalten einen eigenen Abschnitt zu Fehlschlägen, so
 wie es die Anforderung verlangt («where something did not work with the help of AI»).
 Die Bündelung `ai-doku/ai_dokumentation_gruppe_15.md` hat Subraj am 22.11.2026
 angelegt; damit ist dieser Teil von Pflicht 8 erledigt.
 
-**Stand: 🟡 teilweise.** Was fehlt, ist nur noch **ein** Punkt: der Teil «and the
-presentation» bei allen dreien. Die Präsentation entsteht ab dem 24. November; danach
-ist Abschnitt 6 der gebündelten Fassung zu ergänzen. Sie nennt das dort ausdrücklich
-als nachzutragen – korrekt markiert, aber noch nicht erfüllt.
+**Stand: ✅ erfüllt.** Der zuletzt fehlende Teil «and the presentation» ist seit dem
+20.12.2026 für alle drei belegt. Abschnitt 6 der gebündelten Fassung hat jetzt vier
+Unterabschnitte: 6.1 und 6.3 Metehan (Konzeptpräsentation und Überarbeitung des Decks),
+6.2 Subraj (Sprechtext, Folienvorschläge und Anhang, Commit `4194f4b`), 6.4 Lenny
+(Sprechernotizen Folien 6 bis 8, Commit `dfbf7d2`). Der Vorbehalt oben im Dokument
+(«The use of AI for the final presentation is still missing») ist mit `4194f4b`
+gestrichen.
 
 ### Pflicht 9 ⬜ Material auf Moodle · Subraj
 
 > «Making the material (data, Jupyter notebooks, ...) available on Moodle.»
 
-Abgabe im Januar: `materials_group_XX.zip`. Die Gruppennummer ist noch offen.
+Abgabe im Januar: `materials_group_15.zip`.
 
 **Stand: ⬜ offen.**
 
@@ -350,24 +353,30 @@ verlangt.
 > «Use of k-means clustering in addition to the regression or classification model.»
 
 `scripts/04_modell_subraj.ipynb` §8: k-means auf Dichte, Fläche und Anteil 65+,
-standardisiert; Wahl von k über Ellbogenkriterium und Silhouettenkoeffizient (k = 4);
+standardisiert; Wahl von k in §8.2 ausdrücklich als inhaltliche Entscheidung begründet,
+nicht als statistische: das Ellbogenkriterium zeigt keinen klaren Knick, der
+Silhouettenkoeffizient ist bei k = 2 am höchsten, und von k = 3 bis k = 6 unterscheidet
+er sich um weniger als 0.01. Gewählt wird **k = 4**, weil die vier Cluster benennbare
+Gemeindetypen ergeben und jedes Cluster über 200 Gemeinden umfasst;
 Profile der vier Gemeindetypen; Kontrolle gegen die BFS-Gemeindetypologie; Vergleich von
 Preis und Anstieg zwischen den Clustern. Das Clustering kommt zur Regression hinzu und
 ersetzt sie nicht.
 
 **Stand: ✅ erfüllt.**
 
-### Bonus 6 ⬜ Öffentliches GitHub-Repo · Metehan
+### Bonus 6 ✅ Öffentliches GitHub-Repo · Metehan
 
 > «Code on a publicly available GitHub repository (provide the GitHub project URL in
 > the project presentation).»
 
 - Repo: https://github.com/AltayMetehan/data-prices-electronic
 - Sichtbarkeit geprüft am 24.11.2026: **PUBLIC**
+- URL in der Präsentation: 🔍 am 20.12.2026 in der `.pptx` nachgeprüft, sie steht als
+  Textlauf auf **Folie 1** (Titelfolie, unter den Namen) und auf **Folie 15**
+  (Schlussfolie): `github.com/AltayMetehan/data-prices-electronic`
 
-**Stand: ⬜ offen.** Das Repo ist öffentlich, das ist die halbe Anforderung. Die
-andere Hälfte verlangt die URL **in der Präsentation**, und die existiert noch nicht.
-Vorgesehen ist sie auf Folie 1, siehe `folien_entwurf_lenny.md`.
+**Stand: ✅ erfüllt.** Beide Hälften der Anforderung sind belegt: das Repo ist
+öffentlich, und die URL steht in der Präsentation.
 
 ---
 
@@ -393,8 +402,8 @@ Vorgesehen ist sie auf Folie 1, siehe `folien_entwurf_lenny.md`.
 
 | | erfüllt | teilweise | offen |
 |---|---|---|---|
-| Pflicht (9) | 7 | 1 | 1 |
-| Bonus (6) | 4 | 1 | 1 |
+| Pflicht (9) | 8 | – | 1 |
+| Bonus (6) | 5 | 1 | – |
 | Video (7 Pkt) | – | – | alle |
 
 🔍 Am 24.11.2026 auf einem frischen Klon mit frischer virtueller Umgebung geprüft:
@@ -403,18 +412,17 @@ und `04` laufen fehlerfrei, jedes aus seinem Verzeichnis. `sql/03_postgresql.ipy
 braucht einen laufenden PostgreSQL-Server und wurde darum nicht ausgeführt; der Code
 importiert das echte `psycopg2`.
 
-**Lennys Teil:** Pflicht 2 ✅, Bonus 3 ✅, Pflicht 8 🟡 (Präsentationsteil
-fehlt), Bonus 1 🟡 (beansprucht, aber noch nicht im PDF-Anhang).
+**Lennys Teil:** Pflicht 2 ✅, Bonus 3 ✅, Pflicht 8 ✅, Bonus 1 🟡 (beansprucht,
+aber noch nicht im PDF-Anhang).
 
 **Metehans Teil:** Pflicht 1 ✅, Pflicht 3 ✅, Bonus 2 ✅ (am 23.11. nachgeprüft:
 echtes `psycopg2`, Notebook neu ausgeführt, Anleitungen für Windows, macOS und Linux),
-Bonus 6 ⬜ (Repo öffentlich, aber die URL muss in die Präsentation).
+Pflicht 8 ✅, Bonus 6 ✅ (Repo öffentlich, URL auf Folie 1 und Folie 15).
 
-**Subrajs Teil:** Pflicht 4 bis 7 ✅, Bonus 4 ✅, Bonus 5 ✅, Pflicht 9 ⬜ (Zip im Januar).
+**Subrajs Teil:** Pflicht 4 bis 7 ✅, Pflicht 8 ✅, Bonus 4 ✅, Bonus 5 ✅, Pflicht 9 ⬜ (Zip im Januar).
 
-**Offen bis zur Abgabe:** Pflicht 8 (Präsentationsteil), Pflicht 9 (Zip), Bonus 1
-(im PDF-Anhang beanspruchen), Bonus 6 (Repo-URL in der Präsentation nennen), das Video
-und der PDF-Anhang mit Screenshots und Code-Ausschnitten zu jedem Punkt.
+**Offen bis zur Abgabe:** Pflicht 9 (Zip), Bonus 1 (im PDF-Anhang beanspruchen),
+das Video und der PDF-Anhang mit Screenshots und Code-Ausschnitten zu jedem Punkt.
 
 **Was nicht belegbar ist:** Ob Metehans Beschaffungsskript bei einem Lauf exakt die
 Dateien im Repo erzeugt – das wurde nicht nachgerechnet, weil es Netzzugriff braucht.
