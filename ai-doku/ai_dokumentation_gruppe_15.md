@@ -8,7 +8,7 @@ The full logs with all details are there.
 > Moodle asks for the AI reflection in three places: as documentation (mandatory
 > requirement 8), as the section «Reflection on AI usage» in the presentation PDF, and in
 > the slides and the video (criterion 6 of the video assessment). This document is the basis
-> for all three. The use of AI for the final presentation is still missing (section 6).
+> for all three.
 
 ---
 
@@ -133,9 +133,9 @@ documents of Metehan and Subraj.
 ## 6. AI use for the presentation
 
 Mandatory requirement 8 asks for the AI use «for creating the code and the presentation». The
-final slides are made after the concept presentation. It will then be recorded what AI was used
-for in the outline, texts, graphics and video, what was adopted and what had to be rejected or
-corrected. This section will be completed then.
+final slides were made after the concept presentation. Sections 6.1 to 6.4 record what AI was
+used for in the outline, texts, graphics and scripts, what was adopted and what had to be rejected
+or corrected.
 
 ### 6.1 Concept presentation (Metehan, 24/25 November 2026)
 
@@ -182,6 +182,49 @@ eight backup slides, because they bloated the deck; only their key messages rema
 repository (P1, P3), a text about a graphic must be checked against the graphic (P2), and a
 slide has to be looked at as a finished image (P4). The AI optimises for the request it gets;
 the team had to bring in the constraints of the module description itself (P5).
+
+### 6.2 Script, slide proposals and appendix (Subraj, December 2026)
+
+**Tool.** Claude (Anthropic) with the model Claude Opus 5.5 in the Claude app. The script was
+written as a Claude Doc, the slide proposals and the appendix as decks with the «Slides»
+template. Inputs were the final slides from the repository (PPTX and PDF), notebooks 03 and 04,
+`punkteliste.md`, the integration documentation, the AI documents and the Moodle requirements,
+which the AI read in the browser after I had logged in.
+
+**Process.**
+
+| Step | Request | Result |
+|---|---|---|
+| 1 | script for slides 9 to 13, at most 3 minutes, in English | full text per slide with timing |
+| 2 | «municipalities» too often, words hard to pronounce, conclusion must confirm or reject | simpler wording; conclusion as «part 1 confirmed, part 2 rejected», then written out in full sentences |
+| 3 | slide 12 hard to understand, only 2021 shown | separate proposal deck with R² for 2021, 2024 and 2027, shorter text; script with a short explanation of R² |
+| 4 | slide 13 text does not match the script | proposal deck for slide 13 with the answer to the research question; the slides themselves left unchanged |
+| 5 | explanations of the methods, k = 4, R² and p-value | explanations for my own understanding, not adopted into any document |
+| 6 | open points checked against Moodle | list of missing submissions; appendix with evidence per point |
+| 7 | appendix in the same style as the main presentation | appendix rebuilt with the layout, colours and fonts of the final slides |
+
+**Adopted.** The script as a template that I adapted myself, the structure of the appendix (one
+slide per point with requirement, evidence, code or figure and location), the figures from the
+notebooks.
+
+**Rejected.** Changes directly in Metehan's slides. The slide proposals stay suggestions for
+the team.
+
+**Where it did not work.**
+
+| No | What did not work | How it was noticed | Consequence |
+|---|---|---|---|
+| P12 | The first script used «municipalities» in almost every sentence and words that are hard to say in a talk; the conclusion only said «yes» and «no» | reading it aloud | rewritten in shorter, simpler sentences; conclusion written out |
+| P13 | Script and slide 13 did not say the same thing | comparison with the newest slides | proposal deck for slide 13; script adapted to the final slides |
+| P14 | My request to adapt the slides would have changed Metehan's deck | I stopped it | rule: the AI only makes proposals, it changes no file of the others |
+| P15 | The copy of the presentation the AI showed me first was not the newest version | the team had pushed a newer one | fetched again from the repository before every check |
+| P16 | The first appendix contained three details written from memory (a course week per method, a VIF section «§1.2», «0 deviations in 8 columns») | the AI's own check of every statement against the repository | removed before I saw the deck |
+| P17 | The first appendix had its own design and did not fit the main presentation | my feedback | rebuilt in the design of the final slides |
+
+**Learned.** A script must be read aloud and compared with the final slides, not with an older
+version. The AI writes plausible details that are not in our files (P16); every statement on an
+evidence slide needs a location in the repository. And in group work the AI must be told which
+files belong to whom (P14).
 
 ### 6.3 Revision of the deck (Metehan, 25 November to 1 December 2026)
 

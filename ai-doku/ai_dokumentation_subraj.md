@@ -12,7 +12,7 @@ Data Analytics, ZHAW, HS2026. Part of mandatory requirement 8.
 
 | Tool | Used for |
 |---|---|
-| Claude (Anthropic), in the Claude app with a cloud workspace | Understanding the assignment, choice of topic, research question, checking the project plan, code and interpretation of notebooks 03 and 04, translation into English |
+| Claude (Anthropic), in the Claude app with a cloud workspace | Understanding the assignment, choice of topic, research question, checking the project plan, code and interpretation of notebooks 03 and 04, translation into English, presentation script, slide proposals and appendix |
 
 ---
 
@@ -150,6 +150,27 @@ Data Analytics, ZHAW, HS2026. Part of mandatory requirement 8.
   density and price from 2021 to 2024 now also holds at operator level (p = 0.016 instead
   of 0.059). A script then checked every decimal in the texts against the outputs.
 
+### December 2026 – Presentation: script, slide proposals, appendix
+
+- **Helpful:** The AI wrote a script for my slides 9 to 13 (at most 3 minutes) and adapted
+  it after my feedback: fewer repetitions of «municipalities», simpler words, and a
+  conclusion that clearly confirms the first part of the research question and rejects the
+  second.
+- **Helpful:** For slide 12, which I did not understand myself, it made a proposal with R²
+  for all three years and added a short explanation of R² to the script. It also explained
+  the methods, the choice of k = 4, R² and the p-value to me, so that I can answer questions.
+- **Did not work:** Script and slide 13 did not match. When I asked it to adapt the slides,
+  it would have changed Metehan's deck. I stopped it; since then it only makes proposals
+  in separate decks.
+- **Did not work:** The first copy of the presentation it showed me was not the newest
+  version. It now fetches the repository again before each check.
+- **Helpful:** It checked the open points against Moodle and built the appendix with the
+  evidence for every mandatory requirement and bonus point, with code and figures from the
+  notebooks.
+- **Did not work:** The first appendix contained three details written from memory, which
+  the AI removed after checking against the repository, and its design did not fit the
+  main presentation. It was rebuilt in the style of the final slides.
+
 ---
 
 ## What worked well
@@ -173,6 +194,8 @@ Data Analytics, ZHAW, HS2026. Part of mandatory requirement 8.
 - It only checks charts when it actually looks at the images.
 - Its own checks are not complete: a second AI reviewing the same files found gaps that it
   had missed.
+- It works on the files it is given and does not know who owns them. In group work I have to
+  say which files it may change.
 
 ## What I take away from this
 
