@@ -221,10 +221,18 @@ durchsucht.
 geopandas und folium, auch eingefärbte Gemeindekarten. Die Karte zählt für Bonus 3, nicht
 für Bonus 1.
 
-**Stand: 🟡 teilweise.** Die Techniken existieren und sind belegt. Sie sind bis jetzt
-aber nirgends **beansprucht** – diese Liste ist der erste Ort. Vollständig wird der
-Punkt erst, wenn sie im Anhang des Präsentations-PDF mit Screenshots und
-Code-Ausschnitten steht.
+**Beansprucht seit 20.12.2026** in `präsentation_konzept/Appendix Evidence for the
+points, Group 15.pptx`, Folie 12 (Fusszeile A11), Commit `5f5dad0`. 🔍 Nachgeprüft: die
+Folie führt alle acht Techniken in derselben Reihenfolge wie diese Liste und
+wiederholt den Vorbehalt, dass die Python-Karte **nicht** beansprucht wird, sondern zu
+Bonus 3 zählt.
+
+**Stand: 🟡 teilweise.** Beansprucht ist der Punkt. Vollständig wird er erst, wenn der
+Anhang **hinten an `presentation_group_15.pdf` hängt**. Als eigenständiges PDF liegt er
+nicht dort, wo die Aufgabenstellung ihn verlangt:
+
+> «IMPORTANT!!! **In the appendix of the PDF document of the presentation**, include
+> what you think you did to earn the points.»
 
 ### Bonus 2 ✅ PostgreSQL · Metehan
 
@@ -412,8 +420,8 @@ und `04` laufen fehlerfrei, jedes aus seinem Verzeichnis. `sql/03_postgresql.ipy
 braucht einen laufenden PostgreSQL-Server und wurde darum nicht ausgeführt; der Code
 importiert das echte `psycopg2`.
 
-**Lennys Teil:** Pflicht 2 ✅, Bonus 3 ✅, Pflicht 8 ✅, Bonus 1 🟡 (beansprucht,
-aber noch nicht im PDF-Anhang).
+**Lennys Teil:** Pflicht 2 ✅, Bonus 3 ✅, Pflicht 8 ✅, Bonus 1 🟡 (auf Folie 12 des
+Anhangs beansprucht; offen ist nur noch, den Anhang an das Präsentations-PDF zu hängen).
 
 **Metehans Teil:** Pflicht 1 ✅, Pflicht 3 ✅, Bonus 2 ✅ (am 23.11. nachgeprüft:
 echtes `psycopg2`, Notebook neu ausgeführt, Anleitungen für Windows, macOS und Linux),
@@ -421,8 +429,8 @@ Pflicht 8 ✅, Bonus 6 ✅ (Repo öffentlich, URL auf Folie 1 und Folie 15).
 
 **Subrajs Teil:** Pflicht 4 bis 7 ✅, Pflicht 8 ✅, Bonus 4 ✅, Bonus 5 ✅, Pflicht 9 ⬜ (Zip im Januar).
 
-**Offen bis zur Abgabe:** Pflicht 9 (Zip), Bonus 1 (im PDF-Anhang beanspruchen),
-das Video und der PDF-Anhang mit Screenshots und Code-Ausschnitten zu jedem Punkt.
+**Offen bis zur Abgabe:** Pflicht 9 (Zip), Bonus 1 (den bestehenden Anhang hinten an
+`presentation_group_15.pdf` hängen) und das Video.
 
 **Was nicht belegbar ist:** Ob Metehans Beschaffungsskript bei einem Lauf exakt die
 Dateien im Repo erzeugt – das wurde nicht nachgerechnet, weil es Netzzugriff braucht.
