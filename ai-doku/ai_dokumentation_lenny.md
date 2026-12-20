@@ -582,6 +582,112 @@ meant to complement each other leave a gap exactly where they meet.
 
 ---
 
+## AI use for the final presentation
+
+**Tools.** Claude (chat) for drafting and revising the speaker notes
+for slides 6 to 8. Claude Code in VS Code for inserting them into the
+PowerPoint file and for mechanical verification of the deck.
+
+**Inputs.** The slide text extracted from the pptx, the integration
+documentation, the outputs of notebook 01, and the eight assessment
+criteria from the assignment.
+
+**Process.** The first draft was written to be read, not to be
+spoken. I asked for simpler sentences three times before the text was
+usable aloud. I cut repetitions of the word "municipality" where no
+count was involved, and had two sentences rewritten that sounded
+unfinished when said out loud. Before accepting any term I asked what
+it actually meant - H4, eta squared, grid operator - so that I could
+defend it in the colloquium instead of reading it out.
+
+### Case 16: the model wrote a wrong date into the notes
+The draft said "2027 is today". It was December 2026, and the 2027
+tariff applies from January. I found it while reading the text aloud.
+The model had relied on an internal sense of the date instead of
+checking it. A statement about time that nobody verifies because it
+is not a number.
+
+### Case 17: a wrong all-clear on a figure
+The model declared the value -0.21 on the correlation slide still
+correct after the data cleaning. It had recalculated the Spearman
+coefficient itself and got -0.214, which rounds to -0.21. Subraj's
+actual notebook output was -0.216, which rounds to -0.22. Metehan
+corrected it independently, without being asked.
+The rule we had set for exactly this case was: every figure comes
+from a run, never from a reconstruction. The model broke its own
+rule while giving the all-clear. This is the clearest case in the
+whole project of a model trusting itself.
+
+### Case 18: a style question inflated into an error
+The model classified "eta squared <= 7 %" as an error of the same
+kind as "|rho| <= 0.27". The second had become false after the
+cleaning, because the maximum is 0.283. The first was still true,
+because the value is 6.65 %. Checking the actual value took one
+minute and would have prevented the claim.
+
+### Case 19: two contradictory instructions in a row
+Two messages were sent to Claude Code within minutes, the first to
+carry out five open items, the second to skip them. Claude Code
+stopped and asked which applied instead of guessing. The behaviour
+was right. The cause was ours, and it cost a round.
+
+### Case 20: a binary merge silently reverted eight corrections
+Claude Code had made 13 text corrections to the pptx. Metehan then
+worked on an older copy of the file and merged. Git cannot merge a
+binary file, so one whole version wins - and it was his. Eight of the
+13 corrections were reverted without any warning, among them a label
+on the model slide. Nothing in the output of either tool indicated
+this. It was found only by checking each of the 13 corrections
+individually afterwards.
+An AI that edits a binary file cannot see that its work has been
+overwritten. For shared binary files the answer is coordination, not
+merging.
+
+### Case 21: a corrected claim came back through another channel
+The speaker notes for slide 8 said "the blue block around Zurich, Zug
+and Aargau". Counted from the CSV, the claim holds for one of the
+three cantons and fails for the other two. Zurich: none of its 159
+municipalities became cheaper, and its mean increase of 7.00 cts./kWh
+is above the national 6.35. Aargau: none of its 193, and at 9.00 it
+is among the cantons with the steepest increase. Zug: four of its
+eleven, which is 36 per cent against 11 per cent nationally, and
+weighted by population Zug has the smallest increase in the country.
+This exact claim had already been found and corrected once. It is
+case P2 in the group documentation, and the slide itself was changed
+to the neutral wording "blue areas not randomly distributed". But the
+correction was recorded where it was found, on the slide, and not in
+the text that is spoken. Nine days later the model inserted the
+original sentence into the notes verbatim, as instructed, without
+checking it against the data. I read it out in the live presentation
+on 8 December.
+There is a second error on top of the first. When the claim was
+finally checked, the model reported Zug as "four of 227, so 1.8 per
+cent" and treated it as negligible. That is the wrong denominator.
+Against Zug's own eleven municipalities it is 36 per cent and third
+in the country. The figure was judged before it was normalised, which
+is the same failure as case 18.
+Found on 20 December by counting by canton straight from the CSV,
+while checking something else.
+**Lesson:** a correction has to be applied everywhere the statement
+appears, not only where it was found. A claim about a map is worth
+nothing until someone has counted it. And a share means nothing until
+you know what it is a share of.
+
+### Advantages
+Drafting was fast. The model was strong at finding inconsistencies
+across many files at once: a figure in one document against the
+notebook output in another. The verification script it wrote caught
+several reversions we would otherwise have missed.
+
+### What I take from it
+The model is strong at producing and at checking mechanically, and
+weak at knowing when its own output is authoritative. Cases 17 and 18
+are both instances of it trusting itself. The rule that came out of
+this: a figure reaches a slide only from a notebook run, never from
+the model's own recalculation.
+
+---
+
 ## What worked well
 
 - **Finding contradictions in our own texts.** The five errors in the project
@@ -625,4 +731,4 @@ meant to complement each other leave a gap exactly where they meet.
 
 ---
 
-*Last updated: 25 November 2026*
+*Last updated: 20 December 2026*

@@ -223,6 +223,44 @@ the request.
 
 ---
 
+### 6.4 AI use for the final presentation - Lenny
+
+**Task.** Speaker notes for slides 6 to 8, drafted with Claude and
+inserted into the deck with Claude Code.
+
+**What worked.** Drafting was fast, and the model found
+inconsistencies across documents reliably. Before accepting any term
+I asked what it meant, so that every sentence in the notes is one I
+can defend.
+
+**What did not work.** Six cases, in full in
+`ai-doku/ai_dokumentation_lenny.md`, cases 16 to 21:
+
+- The model wrote "2027 is today" into the notes. It was December
+  2026. A statement about time that no number check would catch.
+- It gave a wrong all-clear on the figure -0.21, based on its own
+  recalculation instead of Subraj's notebook output, where the value
+  is -0.216 and rounds to -0.22. Metehan corrected it independently.
+  These were two separate runs; section 6.3 reports the run in which
+  the model recalculated the value correctly.
+- It inflated a style question into an error: "eta squared <= 7 %"
+  is true (6.65 %), unlike "|rho| <= 0.27", which had become false.
+- Claude Code made 13 corrections to the pptx. A later merge of the
+  binary file silently reverted eight of them. An AI editing a binary
+  file cannot see that its work was overwritten.
+- Two contradictory instructions were sent within minutes. Claude Code
+  stopped and asked which applied instead of guessing. The behaviour
+  was right; the cause was ours.
+- It wrote a claim about geography into the speaker notes that the data
+  contradicts for two of the three cantons it named, after the same
+  claim had already been corrected once on the slide itself (P2).
+
+**Lesson.** The model is strong at producing and at checking
+mechanically, weak at knowing when its own output is authoritative.
+Our rule: a figure reaches a slide only from a notebook run.
+
+---
+
 ## 7. What we learned
 
 1. Code without an error message does not automatically produce correct figures (M1, L7, S5).
