@@ -196,7 +196,7 @@ get committed.
 
 ## Status
 
-- Last change: 27 November 2026
+- Last change: 20 December 2026
 - **Done:** data collection and SQLite (Metehan), join of the three sources with
   canton, language region and municipality typology as well as geodata and maps
   (Lenny), EDA with statistical tests and model with k-means (Subraj), PostgreSQL
@@ -205,5 +205,7 @@ get committed.
   named there stay German on purpose, as does `punkteliste.md`.
 - **Done:** placeholder tariff rows in the 2021 data found and filtered, see
   `dokumentation_integration_lenny.md`, section 6b.
-- **Next:** concept presentation on 8 December, then report, video and submission.
+- **Done:** concept presentation held on 8 December 2026, PDF on Moodle.
+- **Next:** final submission on 10 January 2027 with `presentation_group_15.pdf`,
+  `materials_group_15.zip` and `video_recording_group_15.mp4`.
   Open points are in `CLAUDE Data Analytics.md`, section 11, and in `punkteliste.md`.
